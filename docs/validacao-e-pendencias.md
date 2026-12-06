@@ -141,7 +141,7 @@ Sem datas. A ordem segue a numeração dos documentos em `docs/fase/`. Onde o MV
 ### Fase 1: Parte B (fechar a fundação e os domínios)
 
 **Etapa 1: Fundação**
-- ~~C1.01 Repositório e CI~~ ✔ 06/12 (PulsarHabits no GitHub; falta conferir o CI verde e o Serilog com id de correlação).
+- ~~C1.01 Repositório e CI~~ ✔ 06/12 (github.com/mrfit060622/PulsarHabits, público, CI verde; falta o Serilog com id de correlação).
 - ~~C1.03 a C1.05 Bridge v2~~ ✔ 03/12 (falta só o teste com a rede fora de verdade).
 - ~~C1.06 Motor de IA~~ ✔ 04/12.
 - ~~C1.08 e C1.09~~ ✔ 06/12 (falta o aceite real: bridge parado e internet desligada).
