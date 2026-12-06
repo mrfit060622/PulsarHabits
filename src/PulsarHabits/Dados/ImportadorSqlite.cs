@@ -135,8 +135,11 @@ public static class ImportadorSqlite
             if (chave is not { Count: 1 } || chave[0].ClrType != typeof(long)) continue;
             var tabela = $"\"{e.GetSchema()}\".\"{e.GetTableName()}\"";
             var coluna = chave[0].GetColumnName();
+            // Identificadores vêm do modelo do EF (código), não de entrada do usuário; não dá para parametrizar nome de tabela.
+#pragma warning disable EF1002
             await db.Database.ExecuteSqlRawAsync(
                 $"SELECT setval(pg_get_serial_sequence('{tabela}', '{coluna}'), COALESCE((SELECT MAX(\"{coluna}\") FROM {tabela}), 0) + 1, false)", ct);
+#pragma warning restore EF1002
         }
     }
 }
