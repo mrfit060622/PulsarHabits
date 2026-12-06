@@ -41,14 +41,14 @@ public sealed class TentativasTests
 
 public sealed class BackupReservaTests
 {
-    [Fact]
+    [FactWindows]
     public void Drive_desmontado_usa_a_reserva_local()
     {
         var reserva = Rotinas.Backup.PastaReserva(@"G:\Meu Drive\PulsarHabits-backup", @"C:\dados", r => r != @"G:\");
         Assert.Equal(Path.Combine(@"C:\dados", "backup-reserva"), reserva);
     }
 
-    [Fact]
+    [FactWindows]
     public void Drive_montado_usa_a_pasta_normal()
     {
         Assert.Null(Rotinas.Backup.PastaReserva(@"G:\Meu Drive\PulsarHabits-backup", @"C:\dados", _ => true));
