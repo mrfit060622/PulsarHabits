@@ -1,0 +1,6 @@
+{
+  "agente": "geral",
+  "prompt": "E se eu pesar duas vezes no mesmo dia, qual vale?",
+  "sessao_id": "<sessao_id devolvido pela chamada anterior>",
+  "max_turnos": 1
+}

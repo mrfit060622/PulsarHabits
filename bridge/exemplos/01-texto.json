@@ -1,0 +1,6 @@
+{
+  "agente": "geral",
+  "prompt": "Em uma frase: por que pesar todo dia em jejum ajuda a ver a tendência?",
+  "max_turnos": 1,
+  "timeout_s": 60
+}

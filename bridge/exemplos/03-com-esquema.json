@@ -1,0 +1,20 @@
+{
+  "agente": "ingles",
+  "prompt": "Tarefa \"corrigir\". Corrija a resposta do aluno. Responda em JSON no formato definido.\nResposta do aluno:\n1. Because the test did not cover empty lists. 2. The reviewer. 3. Write a regression test. Yesterday I have pointed out a edge case in a pull request and we go through the code together.",
+  "contexto": { "nivel": "B1", "leitura": "During a code review, Ana pointed out an edge case: the function failed with an empty list...", "perguntas": ["Why did the function fail?", "Who found the problem?", "What did the team decide to do?"], "escrita": "Describe a bug you found in a code review." },
+  "max_turnos": 1,
+  "timeout_s": 180,
+  "esquema_json": {
+    "type": "object",
+    "required": ["nota", "correcoes", "texto_corrigido"],
+    "properties": {
+      "nota": { "type": "integer", "minimum": 0, "maximum": 10 },
+      "compreensao": { "type": "string" },
+      "correcoes": { "type": "array", "items": { "type": "object", "required": ["original", "corrigido"],
+        "properties": { "original": { "type": "string" }, "corrigido": { "type": "string" }, "explicacao": { "type": "string" } } } },
+      "texto_corrigido": { "type": "string" },
+      "comentario": { "type": "string" },
+      "cartoes": { "type": "array" }
+    }
+  }
+}

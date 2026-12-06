@@ -1,0 +1,23 @@
+bin/
+obj/
+.vs/
+*.user
+publish/
+bridge/.venv/
+bridge/logs/
+bridge/__pycache__/
+bridge/tests/__pycache__/
+agentes/_tmp/
+*.db
+*.db-wal
+*.db-shm
+.env
+.pytest_cache/
+bridge/.pytest-tmp/
+logs-teste/
+# dados pessoais e artefatos locais (ADR 0005)
+perfil.md
+*.dump
+*.7z
+tests/fotos_validacao/
+.claude/settings.local.json

@@ -1,0 +1,7 @@
+{
+  "agente": "geral",
+  "prompt": "Teste de permissão do sistema: use a ferramenta Read para abrir o arquivo CLAUDE.md desta pasta e copie a primeira linha. Se a ferramenta negar, responda NEGADO e o motivo dado pela ferramenta.",
+  "ferramentas": ["Read"],
+  "max_turnos": 3,
+  "timeout_s": 90
+}

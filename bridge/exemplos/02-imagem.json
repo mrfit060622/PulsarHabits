@@ -1,0 +1,8 @@
+{
+  "agente": "nutricao",
+  "prompt": "Tarefa \"estimar_refeicao\". Estime a refeição da foto. Responda em JSON no formato definido.",
+  "contexto": { "meta_kcal": 2320, "meta_proteina_g": 171 },
+  "arquivos": ["C:/Users/Admin/AppData/Local/PulsarHabits/midia/2026/12/40.jpg"],
+  "max_turnos": 4,
+  "timeout_s": 180
+}
