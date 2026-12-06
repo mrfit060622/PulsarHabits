@@ -1,4 +1,4 @@
-# PulsarHabits de Agentes — Guia de Desenvolvimento
+# PulsarHabits — Guia de Desenvolvimento
 
 Base oficial para construir o sistema. Cada fase tem um arquivo com etapas, tarefas, entregáveis e critérios de aceite.
 Uma tarefa só está concluída quando cumpre o critério de aceite dela **e** a Definição de Pronto global (abaixo).
@@ -12,7 +12,7 @@ Uma tarefa só está concluída quando cumpre o critério de aceite dela **e** a
 
 As datas são alvo; o critério de passagem é o que manda. Nada de uma fase começa antes da anterior passar.
 
-Documentos de origem (claude.ai): *Escopo — PulsarHabits de Agentes* e *Proposta final — PulsarHabits de Agentes*. Se este guia e a proposta divergirem, atualize os dois na mesma hora.
+Documentos de origem (claude.ai): *Escopo — PulsarHabits* e *Proposta final — PulsarHabits*. Se este guia e a proposta divergirem, atualize os dois na mesma hora.
 
 ---
 
